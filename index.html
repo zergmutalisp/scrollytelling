@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Napoleon: A Short Scrollytelling Journey</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Scrollytelling</p>
+      <h1>Napoleon Bonaparte</h1>
+      <p class="subtitle">A simple scroll through the rise, rule, and legacy that reshaped Europe.</p>
+      <div class="hero__stats">
+        <div>
+          <p class="stat">1769</p>
+          <p class="label">Born in Corsica</p>
+        </div>
+        <div>
+          <p class="stat">1804</p>
+          <p class="label">Crowned Emperor</p>
+        </div>
+        <div>
+          <p class="stat">1815</p>
+          <p class="label">Final defeat at Waterloo</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="scrolly">
+    <section class="intro">
+      <p>Napoleon's life moved quickly: a talented officer, a revolutionary general, and finally the architect of an empire. Scroll to follow the contours of his story and the impact he left behind.</p>
+    </section>
+
+    <section class="step" data-step="1">
+      <div class="step__content">
+        <h2>From Corsica to the Revolution</h2>
+        <p>Born in 1769 on the Mediterranean island of Corsica, Napoleon joined the French artillery and rose through the ranks during the French Revolution.</p>
+        <ul>
+          <li>1793: Toulon siege success launches his reputation.</li>
+          <li>1796: Commands the Army of Italy.</li>
+          <li>1798: Egyptian campaign showcases ambition and mythmaking.</li>
+        </ul>
+      </div>
+      <div class="viz">
+        <h3>Early Momentum</h3>
+        <div class="bar" style="--value: 45%">1793</div>
+        <div class="bar" style="--value: 70%">1796</div>
+        <div class="bar" style="--value: 55%">1798</div>
+      </div>
+    </section>
+
+    <section class="step" data-step="2">
+      <div class="step__content">
+        <h2>First Consul to Emperor</h2>
+        <p>By 1799, Napoleon engineered the coup of 18 Brumaire and became First Consul. In 1804 he crowned himself Emperor, promising order after revolutionary chaos.</p>
+        <ul>
+          <li>Centralized administration and merit-based careers.</li>
+          <li>Stabilized finances with the Bank of France.</li>
+          <li>Expanded power through coalition wars.</li>
+        </ul>
+      </div>
+      <div class="viz">
+        <h3>Power Consolidation</h3>
+        <div class="radial">
+          <span>80%</span>
+          <p>Domestic reforms completed</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="3">
+      <div class="step__content">
+        <h2>The Napoleonic Code</h2>
+        <p>The 1804 Civil Code reorganized French law, influencing legal systems across Europe and beyond.</p>
+        <ul>
+          <li>Legal equality for male citizens.</li>
+          <li>Clear property rights and contracts.</li>
+          <li>Enduring influence from Europe to Latin America.</li>
+        </ul>
+      </div>
+      <div class="viz">
+        <h3>Legacy Map</h3>
+        <div class="map">
+          <div class="map__core">France</div>
+          <div class="map__ring">Europe</div>
+          <div class="map__ring map__ring--outer">Global Influence</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="4">
+      <div class="step__content">
+        <h2>Continental War &amp; The Grand Army</h2>
+        <p>At its height, Napoleon's empire stretched across much of continental Europe. But constant war strained resources and alliances.</p>
+        <ul>
+          <li>1805: Victory at Austerlitz.</li>
+          <li>1808: Peninsular War begins.</li>
+          <li>1812: Invasion of Russia turns disastrous.</li>
+        </ul>
+      </div>
+      <div class="viz">
+        <h3>Army Size (Approx.)</h3>
+        <div class="stack">
+          <div class="stack__bar" style="--value: 65%">1805</div>
+          <div class="stack__bar" style="--value: 100%">1812</div>
+          <div class="stack__bar" style="--value: 35%">1813</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-step="5">
+      <div class="step__content">
+        <h2>Defeat, Exile, and Lasting Impact</h2>
+        <p>After defeat and exile to Elba, Napoleon returned for the Hundred Days before falling at Waterloo in 1815. He died in exile on St. Helena in 1821.</p>
+        <ul>
+          <li>1814: Abdicates and sent to Elba.</li>
+          <li>1815: Waterloo ends the empire.</li>
+          <li>1821: Death in exile.</li>
+        </ul>
+      </div>
+      <div class="viz">
+        <h3>Legacy Scorecard</h3>
+        <div class="score">
+          <div>
+            <p class="stat">200+</p>
+            <p class="label">Years of legal influence</p>
+          </div>
+          <div>
+            <p class="stat">5</p>
+            <p class="label">Major coalitions opposed him</p>
+          </div>
+          <div>
+            <p class="stat">1</p>
+            <p class="label">Enduring figure in European memory</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="outro">
+      <h2>Why it still matters</h2>
+      <p>Napoleon accelerated modern statecraft, legal reform, and national identity. His legacy is complicated: a champion of order, a driver of war, and a symbol of how quickly power can rise and fall.</p>
+      <a class="cta" href="https://en.wikipedia.org/wiki/Napoleon" target="_blank" rel="noreferrer">Learn more</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built as a simple scrollytelling page for public viewing.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
